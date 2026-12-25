@@ -1,0 +1,29 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "ashley.level-end",
+	"name": "Level End",
+	"version": "v1.0.0",
+	"developer": "ashley",
+	"description": "Set where a level's gameplay really ends and see your progress towards that point",
+	"dependencies": {
+		"geode.node-ids": ">=1.21.0"
+	},
+	"settings": {
+		"display": {
+			"type": "string",
+			"name": "Shown Percent",
+			"description": "How the percent is shown in levels that have an end set, for example at 90%:\n<cy>Vanilla (Accurate)</c>: 63% (70%)\n<cy>Accurate (Vanilla)</c>: 70% (63%)\n<cy>Accurate only</c>: 70%\n<cy>Vanilla only</c>: 63%\n\nThis only changes what you see. The game always saves and sends the vanilla percent.",
+			"default": "Vanilla (Accurate)",
+			"one-of": ["Vanilla (Accurate)", "Accurate (Vanilla)", "Accurate only", "Vanilla only"]
+		},
+		"mega-hack": {
+			"type": "bool",
+			"name": "Mega Hack Labels",
+			"description": "Also change the percent and best run in Mega Hack's status labels. Noclip accuracy stays as it is.",
+			"default": true
+		}
+	}
+}

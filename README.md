@@ -1,4 +1,4 @@
-# Level End
+# Ashley's Level End
 
 Many levels keep going after the gameplay is over, for example with credits.
 With this mod you set where a level really ends (e.g. 90%), and your progress is
@@ -12,6 +12,14 @@ shown towards that point, next to the real percent: `63% (70%)`, `90% (100%)`.
   `{best_run}`; noclip accuracy is left alone).
 - The mod settings (gear in the End menu) choose between `63% (70%)`, `70% (63%)`, `70%` and `63%`.
 - Not available for main levels and platformers.
+
+## List% records
+
+If you want to submit list% records, keep the vanilla percent visible, because
+that is the one that records are checked by. The default setting shows both:
+`82.17% (100.00%)`. A moderator encouraged leaving the percents as they are to
+make list% records easier to accept, and said that showing both should work out.
+Please avoid "Accurate only" in recordings, and check the rules of your list.
 
 ## Leaderboards
 

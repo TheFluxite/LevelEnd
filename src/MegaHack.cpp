@@ -12,11 +12,15 @@ using namespace geode::prelude;
 static bool s_enabled = true;
 static std::vector<WeakRef<CCLabelBMFont>> s_labels;
 
+// Only MSVC gives readable type names, the others keep them mangled
+static constexpr auto STATUS_TYPE = GEODE_WINDOWS("mega::hacks::status::") GEODE_MACOS("4mega5hacks6status")
+    GEODE_ANDROID("4mega5hacks6status") GEODE_IOS("4mega5hacks6status");
+
 static bool isStatusLabel(CCLabelBMFont* label) {
     static std::type_info const* s_type = nullptr;
     auto& type = typeid(*label);
     if (&type == s_type) return true;
-    if (!std::strstr(type.name(), "mega::hacks::status::")) return false;
+    if (!std::strstr(type.name(), STATUS_TYPE)) return false;
     s_type = &type;
     return true;
 }
